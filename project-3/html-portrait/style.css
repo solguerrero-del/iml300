@@ -1,0 +1,189 @@
+html,
+body {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url("assets/fabric.jpg");
+  background-size: cover;
+  background-position: center;
+  font-family: "Inconsolata", monospace;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.flag-panel {
+  width: 100%;
+  max-width: 700px;
+  margin: 3rem 0;
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 1.2rem;
+}
+
+h1 {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+  max-width: 800px;
+  text-shadow: 3px 3px 6px black;
+  animation: coolAnimation 3s infinite;
+}
+
+h2 {
+  font-family: "Tangerine", cursive;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
+
+@keyframes coolAnimation {
+  0%,
+  100% {
+    color: green;
+  }
+  50% {
+    color: white;
+  }
+}
+
+a {
+  color: white;
+  text-shadow: 1px 1px 4px black;
+}
+
+.center-link {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.indent {
+  text-align: left;
+  text-indent: 2em;
+}
+
+.icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.icon-link {
+  display: inline-block;
+}
+
+/* Floating */
+.float {
+  animation: floatUpDown 3s ease-in-out infinite;
+}
+
+.float-delay {
+  animation-delay: 0.75s;
+}
+
+.float-delay-2 {
+  animation-delay: 1.5s;
+}
+
+.float-delay-3 {
+  animation-delay: 2.25s;
+}
+
+@keyframes floatUpDown {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.icon {
+  height: 120px;
+  border-radius: 10px;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.icon:hover {
+  height: 120px;
+  transform: scale(1.2) rotate(-5deg);
+  filter: drop-shadow(0 0 12px white);
+}
+
+.page-flag {
+  height: 150px;
+}
+
+.page-flag:hover {
+  height: 150px;
+  filter: none;
+}
+
+
+.caption {
+  font-size: 0.95rem;
+  max-width: 500px;
+  line-height: 1.5;
+  color: white;
+  text-shadow: 1px 1px 4px black;
+  text-align: center;
+  margin: 0.5rem auto 1.5rem;
+}
+
+.caption:hover {
+  letter-spacing: normal; /* stops the global p:hover spacing */
+}
+
+/* Global styles */
+img {
+  height: 150px;
+  border-radius: 20px;
+  padding: 10px;
+  transition: 1s;
+}
+
+img:hover {
+  height: 200px;
+  filter: invert(100%);
+}
+
+.TextHover p,
+.TextHover a {
+  transition: text-shadow 0.4s ease;
+}
+
+.TextHover p:hover,
+.TextHover a:hover {
+  text-shadow: 0 0 8px white, 0 0 18px white;
+}

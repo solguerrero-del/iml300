@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>No soy De Aqui, No soy de alla</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Tangerine:wght@400;700&display=swap" rel="stylesheet" />
+
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <audio id="song" src="assets/Cien.mp3" loop></audio>
+
+        <div class="content">
+            <h1>No Soy De Aqui, No Soy De Alla</h1>
+
+            <h2>Do you wanna hear about me?</h2>
+
+            <div class="icons">
+                <a href="page-2.html" class="icon-link float">
+                    <img src="assets/flag.png" alt="Flag" class="icon" />
+                </a>
+
+                <a href="page-3.html" class="icon-link float float-delay">
+                    <img src="assets/cross.png" alt="Cross" class="icon" />
+                </a>
+
+                <a href="page-4.html" class="icon-link float float-delay-2">
+                    <img src="assets/realcult.png" alt="Real Cult" class="icon" />
+                </a>
+
+                <a href="page-5.html" class="icon-link float float-delay-3">
+                    <img src="assets/mouth.png" alt="Mouth" class="icon" />
+                </a>
+            </div>
+
+            <div class="TextHover">
+                <p class="caption">
+                    Folks isolated from their cultures have taken their own
+                    action by creating their own. We are chicanos.
+                </p>
+                <a href="page-6.html" class="center-link">Statement From the Author</a>
+            </div>
+        </div>
+
+        <script>
+            document.addEventListener(
+                "click",
+                () => {
+                    document.getElementById("song").play();
+                },
+                { once: true }
+            );
+        </script>
+    </body>
+</html>
