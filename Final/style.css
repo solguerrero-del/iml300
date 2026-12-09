@@ -1,13 +1,13 @@
 
 body {
   background-image: url('photos/Buginthesky.jpg');
+  font-family: "Gabriela", serif;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
   margin: 0;
   padding: 20px;
-  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
 }
 
