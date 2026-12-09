@@ -1,4 +1,4 @@
-/* ---------- Page ---------- */
+
 body {
   background-image: url("Photos/fruitback.jpg");
   background-size: cover;
@@ -11,7 +11,7 @@ body {
   line-height: 1.5;
 }
 
-/* Soft panel behind each section so text stays readable */
+
 body > div {
   background: rgba(255, 255, 255, 0.85);
   max-width: 900px;
@@ -28,7 +28,7 @@ footer {
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
 }
 
-/* ---------- Gallery (home page) ---------- */
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -49,7 +49,7 @@ footer {
   max-width: 150px;
   height: auto;
   aspect-ratio: 1 / 1;
-  object-fit: contain; /* keeps the whole figure, no cropping or stretching */
+  object-fit: contain; 
   display: block;
   transition: transform 0.2s;
 }
